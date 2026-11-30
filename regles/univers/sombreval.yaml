@@ -8,18 +8,18 @@
 nom: sombreval
 disponible: true
 
-titre: Sombreval
+titre: Les Secrets de Sombreval
 annee: 1348
-sous_titre: La peste remonte la vallée.
+sous_titre: Que la grâce de Notre Sir vous protège
+du mal..
 # ── À TOI ─────────────────────────────────────────────
-# 1. La présentation de ton monde : deux ou trois phrases,
-#    reprises du carnet d'univers rendu le 19 octobre.
-#    Elle n'est pas encore là : ajoute « presentation: >- »
-#    juste sous ce bloc.
-#    Les camps et les textes des écrans viendront ensuite.
-#    D'ici là, le jeu affiche à leur place ce qu'il attend.
-# 2. Les sept couleurs, confirmées par ton atelier. Les
-#    sept NOMS sont imposés : tu ne changes que les valeurs.
+# presentation: >-
+ Automne 1848: Des morts mystérieuses et pertes de bétails inexpliquées frappent le village de
+Sombreval et ses alentours.
+  Dans les ruelles sombres, désertes, et jusqu’à l’orée des bois, les
+murmures d’une menace inconnue se propagent.
+. Parviendrez vous à trouver la vérité derrière ce
+mystère avant que le village entier ne succombe à ses peurs?
 #
 # Pas de troisième ligne ici : Sombreval est déjà allumé.
 # ──────────────────────────────────────────────────────
