@@ -125,6 +125,7 @@
 
 .titre {
   text-shadow:
+    color: var(--encre);
     0 0 15px var(--titre-halo),
     0 0 35px var(--sang-titre),
     0 0 70px var(--sang-titre-fond);
