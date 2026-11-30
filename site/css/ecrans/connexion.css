@@ -56,3 +56,26 @@
    5. le focus : un contour visible au clavier
    Aucune couleur en dur : var(--...) partout.
    ------------------------------------------ */
+.ecran-connexion .accroche,
+.ecran-connexion .pied {
+ color: var(--encre-pale);
+ }
+
+.ecran-connexion input,
+.ecran-connexion .champ{
+ border: 1px solid var(--bordure);
+ border-radius: 4px;
+ background: transparent;
+ color: var(--encre);
+}
+
+.ecran-connexion button,
+.ecran-connexion .bouton {
+  background: var(--accent);
+  color: var(--fond);
+  border: none;
+  cursor: pointer;
+}
+
+
+   
